@@ -1,0 +1,22 @@
+identity:
+  name: extract
+  author: AgentLogicHQ
+  label:
+    en_US: Extract Page Structure
+description:
+  human:
+    en_US: Extract structured JSON from a web page - title, description, headings, content text, links, contact signals, JSON-LD, word count, language.
+  llm: Extract structured information about a web page (title, meta description, heading outline, main content text, internal and external links, contact emails and forms, parsed JSON-LD structured data, word count, language) as JSON. Use this when you need facts about a page rather than its full text.
+parameters:
+  - name: url
+    type: string
+    required: true
+    label:
+      en_US: Page URL
+    human_description:
+      en_US: The page to extract. http and https only.
+    llm_description: The full URL of the web page to extract, including the scheme.
+    form: llm
+extra:
+  python:
+    source: tools/extract.py

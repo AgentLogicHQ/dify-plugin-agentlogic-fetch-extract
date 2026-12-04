@@ -1,0 +1,34 @@
+identity:
+  author: AgentLogicHQ
+  name: agentlogic
+  label:
+    en_US: AgentLogic Fetch + Extract
+  description:
+    en_US: Fetch web pages cleaned to markdown and extract structured JSON from pages, via the AgentLogic Fetch + Extract API.
+  icon: icon.svg
+credentials_for_provider:
+  agentlogic_api_key:
+    type: secret-input
+    label:
+      en_US: AgentLogic API Key
+    placeholder:
+      en_US: al1_...
+    help:
+      en_US: Your AgentLogic API key. Calls are metered against the key's monthly quota.
+    required: true
+  agentlogic_base_url:
+    type: text-input
+    label:
+      en_US: API Base URL
+    placeholder:
+      en_US: https://fetch-extract-api.agentlogic.workers.dev
+    help:
+      en_US: Base URL of the Fetch + Extract API. Leave the default unless you run a self-hosted deployment.
+    required: false
+    default: https://fetch-extract-api.agentlogic.workers.dev
+tools:
+  - tools/fetch.yaml
+  - tools/extract.yaml
+extra:
+  python:
+    source: provider/agentlogic.py

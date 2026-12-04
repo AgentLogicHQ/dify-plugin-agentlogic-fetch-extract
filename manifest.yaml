@@ -1,0 +1,31 @@
+version: 0.1.0
+type: plugin
+author: AgentLogicHQ
+name: agentlogic_fetch_extract
+label:
+  en_US: AgentLogic Fetch + Extract
+description:
+  en_US: Fetch web pages cleaned to readable markdown, and extract structured JSON (title, description, headings, content, links, contact signals, JSON-LD) from any public page, via the AgentLogic Fetch + Extract API with an API key.
+icon: icon.svg
+resource:
+  memory: 268435456
+  permission:
+    tool:
+      enabled: true
+plugins:
+  tools:
+    - provider/agentlogic.yaml
+meta:
+  version: 0.1.0
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+created_at: 2026-12-02T00:00:00Z
+privacy: PRIVACY.md
+tags:
+  - utilities
+  - search

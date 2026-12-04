@@ -1,0 +1,22 @@
+identity:
+  name: fetch
+  author: AgentLogicHQ
+  label:
+    en_US: Fetch Page as Markdown
+description:
+  human:
+    en_US: Fetch a web page and return it cleaned to readable markdown, boilerplate stripped.
+  llm: Fetch the content of a web page URL and return it as cleaned markdown text. Use this when you need the readable content of a page.
+parameters:
+  - name: url
+    type: string
+    required: true
+    label:
+      en_US: Page URL
+    human_description:
+      en_US: The page to fetch. http and https only.
+    llm_description: The full URL of the web page to fetch, including the scheme.
+    form: llm
+extra:
+  python:
+    source: tools/fetch.py
